@@ -61,7 +61,7 @@
     "@dbml/core": "13.1.1",
     "@types/node": "^24.10.7",
     "@vitest/coverage-v8": "^5.0.1",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.42.0",
     "typescript": "^7.0.2",
     "vite": "^8.0.0",
